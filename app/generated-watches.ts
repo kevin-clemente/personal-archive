@@ -532,8 +532,85 @@ export const obsidianWatches = [
     "dial": "#122d48"
   },
   {
-    "slug": "glycine-airman-vintage-the-chief-gmt-40",
+    "slug": "swatch-omega-moonswatch-mission-to-earthphase-silver-snowflake",
     "number": 6,
+    "name": "Swatch × Omega MoonSwatch Mission to Earthphase – Silver Snowflake",
+    "brand": "Swatch",
+    "model": "× Omega MoonSwatch Mission to Earthphase – Silver Snowflake",
+    "status": "Collection",
+    "priority": "owned",
+    "priorityRank": 0,
+    "priorityLabel": "Owned",
+    "categories": [
+      "Chronograph",
+      "Moonphase",
+      "Earthphase"
+    ],
+    "reference": "SSX01B701",
+    "movement": "Quartz chronograph",
+    "caseSize": "42 mm",
+    "waterResistance": "3 bar",
+    "crystal": "Bio-Sourced Material",
+    "bracelet": "Black VELCRO®",
+    "year": null,
+    "madeIn": null,
+    "targetPrice": null,
+    "idealPrice": null,
+    "purchasePrice": null,
+    "summary": "Quartz chronograph · 42 mm · 3 bar",
+    "thoughts": null,
+    "personalNotes": null,
+    "purchaseNote": null,
+    "purchaseLead": null,
+    "notes": [],
+    "specText": null,
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Quartz chronograph"
+      },
+      {
+        "label": "Displays",
+        "value": "Earth phase and moon phase"
+      },
+      {
+        "label": "Case",
+        "value": "Black Bioceramic, 42 mm diameter, 13.75 mm thick"
+      },
+      {
+        "label": "Lug-to-lug",
+        "value": "47.30 mm"
+      },
+      {
+        "label": "Dial",
+        "value": "Black"
+      },
+      {
+        "label": "Strap",
+        "value": "Black VELCRO®"
+      },
+      {
+        "label": "Water resistance",
+        "value": "3 bar"
+      }
+    ],
+    "image": {
+      "src": "/watches/swatch-omega-moonswatch-mission-to-earthphase-silver-snowflake.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Swatch × Omega MoonSwatch Mission to Earthphase – Silver Snowflake — Silver Snowflake in black Bioceramic.",
+      "fit": "contain",
+      "background": "rgb(33 33 33)",
+      "caption": "Silver Snowflake in black Bioceramic.",
+      "source": "https://www.swatch.com/en-us/mission-to-earthphase-silver-snowflake-ssx01b701/SSX01B701.html/"
+    },
+    "detail": "Quartz chronograph · 42 mm",
+    "accent": "#aab4bb",
+    "dial": "#14191d"
+  },
+  {
+    "slug": "glycine-airman-vintage-the-chief-gmt-40",
+    "number": 7,
     "name": "Glycine Airman Vintage The Chief GMT 40",
     "brand": "Glycine",
     "model": "Airman Vintage The Chief GMT 40",
@@ -613,7 +690,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "seiko-prospex-alpinist-classic-pine-green",
-    "number": 7,
+    "number": 8,
     "name": "Seiko Prospex Alpinist 'Classic Pine Green'",
     "brand": "Seiko",
     "model": "Prospex Alpinist 'Classic Pine Green'",
@@ -721,7 +798,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "hamilton-khaki-field-mechanical-38",
-    "number": 8,
+    "number": 9,
     "name": "Hamilton Khaki Field Mechanical 38",
     "brand": "Hamilton",
     "model": "Khaki Field Mechanical 38",
@@ -767,7 +844,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "certina-ds-action-diver-38",
-    "number": 9,
+    "number": 10,
     "name": "Certina DS Action Diver 38",
     "brand": "Certina",
     "model": "DS Action Diver 38",
@@ -813,7 +890,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "baltic-mr-classic",
-    "number": 10,
+    "number": 11,
     "name": "Baltic MR Classic",
     "brand": "Baltic",
     "model": "MR Classic",
@@ -859,7 +936,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "iwc-pilots-watch-mark-xx",
-    "number": 11,
+    "number": 12,
     "name": "IWC Pilot's Watch Mark XX",
     "brand": "IWC",
     "model": "Pilot's Watch Mark XX",
@@ -935,7 +1012,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "longines-spirit-zulu-time-green",
-    "number": 12,
+    "number": 13,
     "name": "Longines Spirit Zulu Time Green",
     "brand": "Longines",
     "model": "Spirit Zulu Time Green",
@@ -982,7 +1059,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "tissot-gentleman-powermatic-80",
-    "number": 13,
+    "number": 14,
     "name": "Tissot Gentleman Powermatic 80",
     "brand": "Tissot",
     "model": "Gentleman Powermatic 80",
@@ -1028,7 +1105,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "lorier-hyperion",
-    "number": 14,
+    "number": 15,
     "name": "Lorier Hyperion",
     "brand": "Lorier",
     "model": "Hyperion",
@@ -1075,7 +1152,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "nodus-contrail-gmt",
-    "number": 15,
+    "number": 16,
     "name": "Nodus Contrail GMT",
     "brand": "Nodus",
     "model": "Contrail GMT",
@@ -1122,7 +1199,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "traska-venturer-gmt",
-    "number": 16,
+    "number": 17,
     "name": "Traska Venturer GMT",
     "brand": "Traska",
     "model": "Venturer GMT",
@@ -1169,7 +1246,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "mido-commander-gradient",
-    "number": 17,
+    "number": 18,
     "name": "Mido Commander Gradient",
     "brand": "Mido",
     "model": "Commander Gradient",
@@ -1245,7 +1322,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "audemars-piguet-code-11-59-starwheel",
-    "number": 18,
+    "number": 19,
     "name": "Audemars Piguet Code 11.59 Starwheel",
     "brand": "Audemars Piguet",
     "model": "Code 11.59 Starwheel",
@@ -1292,7 +1369,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "iwc-portugieser-perpetual-calendar",
-    "number": 19,
+    "number": 20,
     "name": "IWC Portugieser Perpetual Calendar",
     "brand": "IWC",
     "model": "Portugieser Perpetual Calendar",
@@ -1365,7 +1442,7 @@ export const obsidianWatches = [
   }
 ] as const;
 export const watchPlan = {
-  "overview": "Owned: 5 watches — 2 automatic and 3 quartz, including one Eco-Drive. The collection covers skeleton, day/date, chronograph, classic/everyday, and outdoor tool-watch styles, plus altimeter and compass functions. A GMT, diver, manual-wind field watch, and dedicated dress watch remain gaps.",
+  "overview": "Owned: 6 watches — 2 automatic and 4 quartz, including one Eco-Drive. The collection covers skeleton, day/date, chronograph, classic/everyday, and outdoor tool-watch styles, plus Earth phase, moon phase, altimeter and compass functions. A GMT, diver, manual-wind field watch, and dedicated dress watch remain gaps.",
   "priorities": [
     {
       "rank": 1,
