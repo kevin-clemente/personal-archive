@@ -609,95 +609,15 @@ export const obsidianWatches = [
     "dial": "#14191d"
   },
   {
-    "slug": "glycine-airman-vintage-the-chief-gmt-40",
-    "number": 7,
-    "name": "Glycine Airman Vintage The Chief GMT 40",
-    "brand": "Glycine",
-    "model": "Airman Vintage The Chief GMT 40",
-    "status": "Wishlist",
-    "priority": 1,
-    "priorityRank": 1,
-    "priorityLabel": "Next purchase",
-    "categories": [
-      "GMT",
-      "Pilot"
-    ],
-    "reference": "GL0304",
-    "movement": "Sellita SW330-2 automatic",
-    "caseSize": "40 mm",
-    "waterResistance": "30 m",
-    "crystal": "Sapphire",
-    "bracelet": "Brown leather",
-    "year": null,
-    "madeIn": null,
-    "targetPrice": "€600–700",
-    "idealPrice": "≤ €650 ideal",
-    "purchasePrice": null,
-    "summary": "Distinctive first GMT candidate. The 30 m water resistance makes it a dressier/travel watch rather than a water watch. This replaces the Traska Venturer GMT as the main GMT target.",
-    "thoughts": null,
-    "personalNotes": "Distinctive first GMT candidate. The 30 m water resistance makes it a dressier/travel watch rather than a water watch. This replaces the Traska Venturer GMT as the main GMT target.",
-    "purchaseNote": "Priority: #1 next purchase and main GMT target. Aim for an all-in price of roughly €600–€700; ≤€650 is especially attractive. €700–€800 may be acceptable from an EU seller with a full warranty. Wait at €995. Compare dealer and Catawiki prices after fees, shipping, and any import costs. This watch is on the Catawiki Watch Scout schedule.",
-    "purchaseLead": "Priority: #1 next purchase and main GMT target. Aim for an all-in price of roughly €600–€700; ≤€650 is especially attractive. €700–€800 may be acceptable from an EU seller with a full warranty. Wait at €995.",
-    "notes": [],
-    "specText": null,
-    "specs": [
-      {
-        "label": "Case diameter",
-        "value": "40 mm"
-      },
-      {
-        "label": "Movement",
-        "value": "Sellita SW330-2 automatic; 25 jewels"
-      },
-      {
-        "label": "Dial",
-        "value": "Champagne/silver 24-hour dial, blue hands"
-      },
-      {
-        "label": "Case",
-        "value": "Antique-bronze-tone steel"
-      },
-      {
-        "label": "Crystal",
-        "value": "Sapphire"
-      },
-      {
-        "label": "Water resistance",
-        "value": "30 m"
-      },
-      {
-        "label": "Strap",
-        "value": "Brown leather"
-      },
-      {
-        "label": "Bezel",
-        "value": "Rotating bezel with locking mechanism"
-      }
-    ],
-    "image": {
-      "src": "/watches/glycine-airman-vintage-the-chief-gmt-40.webp",
-      "width": 1100,
-      "height": 1100,
-      "alt": "Glycine Airman Vintage The Chief GMT 40 — Exact GL0304, official Glycine product image.",
-      "fit": "contain",
-      "background": "rgb(252 250 250)",
-      "caption": "Exact GL0304, official Glycine product image.",
-      "source": "https://www.glycinewatches.com/products/glycine-gl0304"
-    },
-    "detail": "Sellita SW330-2 automatic · 40 mm",
-    "accent": "#a79a86",
-    "dial": "#202018"
-  },
-  {
     "slug": "seiko-prospex-alpinist-classic-pine-green",
-    "number": 8,
+    "number": 7,
     "name": "Seiko Prospex Alpinist 'Classic Pine Green'",
     "brand": "Seiko",
     "model": "Prospex Alpinist 'Classic Pine Green'",
     "status": "Wishlist",
-    "priority": 2,
-    "priorityRank": 2,
-    "priorityLabel": "Priority #2",
+    "priority": 1,
+    "priorityRank": 1,
+    "priorityLabel": "Next purchase",
     "categories": [
       "Field",
       "Alpinist"
@@ -716,8 +636,8 @@ export const obsidianWatches = [
     "summary": "The Alpinist line dates to 1959, built for Japanese \"Yama-otoko\" mountain men. This reference adds a compass bezel, 200 m water resistance, and the 72-hour 6R55 to the collection — a proper outdoor/land watch r…",
     "thoughts": null,
     "personalNotes": "The Alpinist line dates to 1959, built for Japanese \"Yama-otoko\" mountain men. This reference adds a compass bezel, 200 m water resistance, and the 72-hour 6R55 to the collection — a proper outdoor/land watch rather than another everyday piece, and the green dial gives the collection a colour it does not have yet.",
-    "purchaseNote": "Priority: #2 — one of the next purchases. EU street price is roughly €885–€930 in late 2026 (idealo, Chrono24); official Seiko price is USD 900. Target under €900 all-in, and ≤€850 is a strong buy. Check EU dealer pricing against grey-market and Catawiki listings before committing.",
-    "purchaseLead": "Priority: #2 — one of the next purchases. EU street price is roughly €885–€930 in late 2026 (idealo, Chrono24); official Seiko price is USD 900. Target under €900 all-in, and ≤€850 is a strong buy.",
+    "purchaseNote": "Priority: #1 — one of the next purchases. EU street price is roughly €885–€930 in late 2026 (idealo, Chrono24); official Seiko price is USD 900. Target under €900 all-in, and ≤€850 is a strong buy. Check EU dealer pricing against grey-market and Catawiki listings before committing.",
+    "purchaseLead": "Priority: #1 — one of the next purchases. EU street price is roughly €885–€930 in late 2026 (idealo, Chrono24); official Seiko price is USD 900. Target under €900 all-in, and ≤€850 is a strong buy.",
     "notes": [],
     "specText": null,
     "specs": [
@@ -797,456 +717,8 @@ export const obsidianWatches = [
     "dial": "#25363d"
   },
   {
-    "slug": "hamilton-khaki-field-mechanical-38",
-    "number": 9,
-    "name": "Hamilton Khaki Field Mechanical 38",
-    "brand": "Hamilton",
-    "model": "Khaki Field Mechanical 38",
-    "status": "Wishlist",
-    "priority": 3,
-    "priorityRank": 3,
-    "priorityLabel": "Priority #3",
-    "categories": [
-      "Field"
-    ],
-    "reference": null,
-    "movement": "Manual wind",
-    "caseSize": "38 mm",
-    "waterResistance": null,
-    "crystal": null,
-    "bracelet": "Textile / leather",
-    "year": null,
-    "madeIn": null,
-    "targetPrice": "€350–400",
-    "idealPrice": null,
-    "purchasePrice": null,
-    "summary": "Adds a field watch and manual winding to the collection.",
-    "thoughts": null,
-    "personalNotes": "Adds a field watch and manual winding to the collection.",
-    "purchaseNote": "Priority: #3. Catawiki auction target: €350–€400 all-in. First manual-wind field watch. Compare fees and shipping before bidding.",
-    "purchaseLead": "Priority: #3. Catawiki auction target: €350–€400 all-in. First manual-wind field watch. Compare fees and shipping before bidding.",
-    "notes": [],
-    "specText": "Manual-wind field watch; 38 mm. Textile, canvas, or leather strap preferred.",
-    "specs": [],
-    "image": {
-      "src": "/watches/hamilton-khaki-field-mechanical-38.webp",
-      "width": 265,
-      "height": 265,
-      "alt": "Hamilton Khaki Field Mechanical 38 — Example 38 mm black-dial textile-strap variant, H69439931.",
-      "fit": "contain",
-      "background": null,
-      "caption": "Example 38 mm black-dial textile-strap variant, H69439931.",
-      "source": "https://www.hamiltonwatch.com/en-us/h69439931"
-    },
-    "detail": "Manual wind · 38 mm",
-    "accent": "#9aa2a6",
-    "dial": "#1e2c3f"
-  },
-  {
-    "slug": "certina-ds-action-diver-38",
-    "number": 10,
-    "name": "Certina DS Action Diver 38",
-    "brand": "Certina",
-    "model": "DS Action Diver 38",
-    "status": "Wishlist",
-    "priority": 4,
-    "priorityRank": 4,
-    "priorityLabel": "Priority #4",
-    "categories": [
-      "Diver"
-    ],
-    "reference": null,
-    "movement": "Powermatic 80 automatic",
-    "caseSize": "38 mm",
-    "waterResistance": null,
-    "crystal": null,
-    "bracelet": "Steel bracelet",
-    "year": null,
-    "madeIn": null,
-    "targetPrice": "Under €1,000",
-    "idealPrice": null,
-    "purchasePrice": null,
-    "summary": "Fills the diver gap in the collection.",
-    "thoughts": null,
-    "personalNotes": "Fills the diver gap in the collection.",
-    "purchaseNote": "Priority: #4. Target under €1,000 all-in. First dedicated mechanical diver. Compare the exact variant and condition before purchase.",
-    "purchaseLead": "Priority: #4. Target under €1,000 all-in. First dedicated mechanical diver. Compare the exact variant and condition before purchase.",
-    "notes": [],
-    "specText": "38 mm mechanical diver with Powermatic 80 movement. Steel bracelet preferred.",
-    "specs": [],
-    "image": {
-      "src": "/watches/certina-ds-action-diver-38.webp",
-      "width": 667,
-      "height": 1000,
-      "alt": "Certina DS Action Diver 38 — Example black-dial steel-bracelet variant, C032.807.11.051.00.",
-      "fit": "contain",
-      "background": null,
-      "caption": "Example black-dial steel-bracelet variant, C032.807.11.051.00.",
-      "source": "https://www.certina.com/en/watch/ds-action-diver-38mm-powermatic-80/c0328071105100"
-    },
-    "detail": "Powermatic 80 automatic · 38 mm",
-    "accent": "#b0a590",
-    "dial": "#30281c"
-  },
-  {
-    "slug": "baltic-mr-classic",
-    "number": 11,
-    "name": "Baltic MR Classic",
-    "brand": "Baltic",
-    "model": "MR Classic",
-    "status": "Wishlist",
-    "priority": 5,
-    "priorityRank": 5,
-    "priorityLabel": "Priority #5",
-    "categories": [
-      "Dress"
-    ],
-    "reference": null,
-    "movement": "Automatic micro-rotor",
-    "caseSize": null,
-    "waterResistance": null,
-    "crystal": null,
-    "bracelet": "Leather strap",
-    "year": null,
-    "madeIn": null,
-    "targetPrice": "Around €600",
-    "idealPrice": null,
-    "purchasePrice": null,
-    "summary": "Adds a dedicated dress watch and micro-rotor movement.",
-    "thoughts": null,
-    "personalNotes": "Adds a dedicated dress watch and micro-rotor movement.",
-    "purchaseNote": "Priority: #5. Target around €600 all-in.",
-    "purchaseLead": "Priority: #5. Target around €600 all-in.",
-    "notes": [],
-    "specText": "Dress watch with an automatic micro-rotor movement and small seconds. Leather strap preferred.",
-    "specs": [],
-    "image": {
-      "src": "/watches/baltic-mr-classic.webp",
-      "width": 1100,
-      "height": 732,
-      "alt": "Baltic MR Classic — Example blue-dial MR Classic; dial colour is not yet chosen.",
-      "fit": "contain",
-      "background": "rgb(92 86 86)",
-      "caption": "Example blue-dial MR Classic; dial colour is not yet chosen.",
-      "source": "https://baltic-watches.com/en/products/mr-classic-blue"
-    },
-    "detail": "Automatic micro-rotor",
-    "accent": "#b7a7a0",
-    "dial": "#2a1d1c"
-  },
-  {
-    "slug": "iwc-pilots-watch-mark-xx",
-    "number": 12,
-    "name": "IWC Pilot's Watch Mark XX",
-    "brand": "IWC",
-    "model": "Pilot's Watch Mark XX",
-    "status": "Wishlist",
-    "priority": "premium",
-    "priorityRank": 5,
-    "priorityLabel": "Premium target",
-    "categories": [
-      "Pilot",
-      "Premium"
-    ],
-    "reference": null,
-    "movement": "IWC calibre 32111 automatic",
-    "caseSize": "40 mm",
-    "waterResistance": "100 m",
-    "crystal": "Sapphire",
-    "bracelet": "Leather preferred",
-    "year": null,
-    "madeIn": null,
-    "targetPrice": "€4,000–4,500",
-    "idealPrice": "≤ €4,000 ideal",
-    "purchasePrice": null,
-    "summary": "Premium pilot watch goal.",
-    "thoughts": null,
-    "personalNotes": "Premium pilot watch goal.",
-    "purchaseNote": "Premium pilot target. Pre-owned target €4,000–€4,500; ≤€4,000 is excellent. The earlier collection note recorded retail at approximately €5,900; verify current price and exact variant when shopping.",
-    "purchaseLead": "Premium pilot target. Pre-owned target €4,000–€4,500; ≤€4,000 is excellent. The earlier collection note recorded retail at approximately €5,900; verify current price and exact variant when shopping.",
-    "notes": [],
-    "specText": null,
-    "specs": [
-      {
-        "label": "Case diameter",
-        "value": "40 mm"
-      },
-      {
-        "label": "Movement",
-        "value": "IWC calibre 32111 automatic"
-      },
-      {
-        "label": "Power reserve",
-        "value": "120 hours / 5 days"
-      },
-      {
-        "label": "Crystal",
-        "value": "Sapphire"
-      },
-      {
-        "label": "Water resistance",
-        "value": "100 m"
-      },
-      {
-        "label": "Strap",
-        "value": "Leather preferred"
-      },
-      {
-        "label": "Dial colour",
-        "value": "Undecided"
-      }
-    ],
-    "image": {
-      "src": "/watches/iwc-pilots-watch-mark-xx.webp",
-      "width": 1100,
-      "height": 619,
-      "alt": "IWC Pilot's Watch Mark XX — Official IWC press image of a green-dial Mark XX; my dial choice is undecided.",
-      "fit": "contain",
-      "background": "rgb(42 79 66)",
-      "caption": "Official IWC press image of a green-dial Mark XX; my dial choice is undecided.",
-      "source": "https://press.iwc.com/iwc-schaffhausen-completes-the-pilots-watch-mark-xx-collection-with-four-new-models-en/"
-    },
-    "detail": "IWC calibre 32111 automatic · 40 mm",
-    "accent": "#9baa9a",
-    "dial": "#1b2a1b"
-  },
-  {
-    "slug": "longines-spirit-zulu-time-green",
-    "number": 13,
-    "name": "Longines Spirit Zulu Time Green",
-    "brand": "Longines",
-    "model": "Spirit Zulu Time Green",
-    "status": "Wishlist",
-    "priority": "premium",
-    "priorityRank": 5,
-    "priorityLabel": "Premium target",
-    "categories": [
-      "GMT",
-      "Premium"
-    ],
-    "reference": null,
-    "movement": "Automatic",
-    "caseSize": null,
-    "waterResistance": null,
-    "crystal": null,
-    "bracelet": null,
-    "year": null,
-    "madeIn": null,
-    "targetPrice": null,
-    "idealPrice": null,
-    "purchasePrice": null,
-    "summary": "Premium upgrade beyond the main Glycine GMT target.",
-    "thoughts": null,
-    "personalNotes": "Premium upgrade beyond the main Glycine GMT target.",
-    "purchaseNote": "Premium GMT target. Watching Catawiki; buy only at a strong all-in price after checking fees, shipping, and condition. No fixed price target recorded.",
-    "purchaseLead": "Premium GMT target. Watching Catawiki; buy only at a strong all-in price after checking fees, shipping, and condition. No fixed price target recorded.",
-    "notes": [],
-    "specText": "Green-bezel traveller GMT. Confirm exact case size and reference for any listing.",
-    "specs": [],
-    "image": {
-      "src": "/watches/longines-spirit-zulu-time-green.webp",
-      "width": 1100,
-      "height": 1100,
-      "alt": "Longines Spirit Zulu Time Green — Example green-bezel 39 mm variant, L3.802.4.63.6; confirm the desired size/reference before buying.",
-      "fit": "contain",
-      "background": null,
-      "caption": "Example green-bezel 39 mm variant, L3.802.4.63.6; confirm the desired size/reference before buying.",
-      "source": "https://www.longines.com/en-us/p/watch-longines-spirit-l3-802-4-63-6"
-    },
-    "detail": "Automatic",
-    "accent": "#a9a0b5",
-    "dial": "#241d2a"
-  },
-  {
-    "slug": "tissot-gentleman-powermatic-80",
-    "number": 14,
-    "name": "Tissot Gentleman Powermatic 80",
-    "brand": "Tissot",
-    "model": "Gentleman Powermatic 80",
-    "status": "Wishlist",
-    "priority": "low",
-    "priorityRank": 6,
-    "priorityLabel": "Low priority",
-    "categories": [
-      "Everyday"
-    ],
-    "reference": null,
-    "movement": "Automatic",
-    "caseSize": null,
-    "waterResistance": null,
-    "crystal": null,
-    "bracelet": "Steel bracelet",
-    "year": null,
-    "madeIn": null,
-    "targetPrice": "Under €1,000",
-    "idealPrice": null,
-    "purchasePrice": null,
-    "summary": "Overlaps with the owned Orient Classic/Contemporary Day-Date, so it is not an active purchase target.",
-    "thoughts": null,
-    "personalNotes": "Overlaps with the owned Orient Classic/Contemporary Day-Date, so it is not an active purchase target.",
-    "purchaseNote": "Low priority. Earlier target: under €1,000. Revisit only if the price is compelling and the watch adds enough beyond the Orient.",
-    "purchaseLead": "Low priority. Earlier target: under €1,000. Revisit only if the price is compelling and the watch adds enough beyond the Orient.",
-    "notes": [],
-    "specText": "Automatic everyday watch with approximately 80-hour power reserve. Steel bracelet preferred.",
-    "specs": [],
-    "image": {
-      "src": "/watches/tissot-gentleman-powermatic-80.webp",
-      "width": 1100,
-      "height": 1100,
-      "alt": "Tissot Gentleman Powermatic 80 — Example blue-dial steel-bracelet variant, T127.407.11.041.00.",
-      "fit": "contain",
-      "background": null,
-      "caption": "Example blue-dial steel-bracelet variant, T127.407.11.041.00.",
-      "source": "https://www.tissotwatches.com/en-en/t1274071104100.html"
-    },
-    "detail": "Automatic",
-    "accent": "#aab4bb",
-    "dial": "#14191d"
-  },
-  {
-    "slug": "lorier-hyperion",
-    "number": 15,
-    "name": "Lorier Hyperion",
-    "brand": "Lorier",
-    "model": "Hyperion",
-    "status": "Wishlist",
-    "priority": "alternative",
-    "priorityRank": 7,
-    "priorityLabel": "Alternative",
-    "categories": [
-      "GMT",
-      "Alternative"
-    ],
-    "reference": null,
-    "movement": null,
-    "caseSize": null,
-    "waterResistance": null,
-    "crystal": null,
-    "bracelet": null,
-    "year": null,
-    "madeIn": null,
-    "targetPrice": null,
-    "idealPrice": null,
-    "purchasePrice": null,
-    "summary": "Retained from the original watch collection wishlist.",
-    "thoughts": null,
-    "personalNotes": "Retained from the original watch collection wishlist.",
-    "purchaseNote": "GMT alternative. No price target recorded.",
-    "purchaseLead": "GMT alternative. No price target recorded.",
-    "notes": [],
-    "specText": "Exact model, reference, and specifications not yet recorded.",
-    "specs": [],
-    "image": {
-      "src": "/watches/lorier-hyperion.webp",
-      "width": 1100,
-      "height": 1100,
-      "alt": "Lorier Hyperion — Example Hyperion Black Date variant; reference is not selected.",
-      "fit": "contain",
-      "background": "rgb(244 244 244)",
-      "caption": "Example Hyperion Black Date variant; reference is not selected.",
-      "source": "https://www.lorierwatches.com/products/watch-hyperion-black-date-bracelet-897080"
-    },
-    "detail": "Details in Obsidian",
-    "accent": "#929da3",
-    "dial": "#d7d1bd"
-  },
-  {
-    "slug": "nodus-contrail-gmt",
-    "number": 16,
-    "name": "Nodus Contrail GMT",
-    "brand": "Nodus",
-    "model": "Contrail GMT",
-    "status": "Wishlist",
-    "priority": "alternative",
-    "priorityRank": 7,
-    "priorityLabel": "Alternative",
-    "categories": [
-      "GMT",
-      "Alternative"
-    ],
-    "reference": null,
-    "movement": null,
-    "caseSize": null,
-    "waterResistance": null,
-    "crystal": null,
-    "bracelet": null,
-    "year": null,
-    "madeIn": null,
-    "targetPrice": null,
-    "idealPrice": null,
-    "purchasePrice": null,
-    "summary": "Retained from the original watch collection wishlist.",
-    "thoughts": null,
-    "personalNotes": "Retained from the original watch collection wishlist.",
-    "purchaseNote": "GMT alternative. No price target recorded.",
-    "purchaseLead": "GMT alternative. No price target recorded.",
-    "notes": [],
-    "specText": "Exact model, reference, and specifications not yet recorded.",
-    "specs": [],
-    "image": {
-      "src": "/watches/nodus-contrail-gmt.webp",
-      "width": 1100,
-      "height": 1100,
-      "alt": "Nodus Contrail GMT — Example Contrail GMT Impulse variant; colour and reference are not selected.",
-      "fit": "contain",
-      "background": "rgb(247 247 247)",
-      "caption": "Example Contrail GMT Impulse variant; colour and reference are not selected.",
-      "source": "https://www.noduswatches.com/contrail-gmt/p/contrail-gmt-impulse"
-    },
-    "detail": "Details in Obsidian",
-    "accent": "#7f8b92",
-    "dial": "#17191c"
-  },
-  {
-    "slug": "traska-venturer-gmt",
-    "number": 17,
-    "name": "Traska Venturer GMT",
-    "brand": "Traska",
-    "model": "Venturer GMT",
-    "status": "Wishlist",
-    "priority": "alternative",
-    "priorityRank": 7,
-    "priorityLabel": "Alternative",
-    "categories": [
-      "GMT",
-      "Alternative"
-    ],
-    "reference": null,
-    "movement": "Miyota 9075 automatic",
-    "caseSize": null,
-    "waterResistance": null,
-    "crystal": null,
-    "bracelet": null,
-    "year": null,
-    "madeIn": null,
-    "targetPrice": "€800–900",
-    "idealPrice": null,
-    "purchasePrice": null,
-    "summary": "Keep on the wishlist for comparison without displacing the Glycine as purchase priority #1.",
-    "thoughts": null,
-    "personalNotes": "Keep on the wishlist for comparison without displacing the Glycine as purchase priority #1.",
-    "purchaseNote": "Former main GMT target, now a lower-priority alternative to Glycine Airman Vintage The Chief GMT 40 GL0304. Earlier budget: around €800–€900.",
-    "purchaseLead": "Former main GMT target, now a lower-priority alternative to Glycine Airman Vintage The Chief GMT 40 GL0304. Earlier budget: around €800–€900.",
-    "notes": [],
-    "specText": "Miyota 9075 automatic traveller GMT.",
-    "specs": [],
-    "image": {
-      "src": "/watches/traska-venturer-gmt.webp",
-      "width": 1100,
-      "height": 1100,
-      "alt": "Traska Venturer GMT — Example Arctic White variant; colour and reference are not selected.",
-      "fit": "contain",
-      "background": "rgb(247 247 247)",
-      "caption": "Example Arctic White variant; colour and reference are not selected.",
-      "source": "https://www.traskawatch.com/products/venturer-gmt-arctic-white"
-    },
-    "detail": "Miyota 9075 automatic",
-    "accent": "#8ba4a9",
-    "dial": "#183640"
-  },
-  {
     "slug": "mido-commander-gradient",
-    "number": 18,
+    "number": 8,
     "name": "Mido Commander Gradient",
     "brand": "Mido",
     "model": "Commander Gradient",
@@ -1322,7 +794,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "audemars-piguet-code-11-59-starwheel",
-    "number": 19,
+    "number": 9,
     "name": "Audemars Piguet Code 11.59 Starwheel",
     "brand": "Audemars Piguet",
     "model": "Code 11.59 Starwheel",
@@ -1369,7 +841,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "iwc-portugieser-perpetual-calendar",
-    "number": 20,
+    "number": 10,
     "name": "IWC Portugieser Perpetual Calendar",
     "brand": "IWC",
     "model": "Portugieser Perpetual Calendar",
@@ -1446,73 +918,14 @@ export const watchPlan = {
   "priorities": [
     {
       "rank": 1,
-      "name": "Glycine Airman Vintage The Chief GMT 40",
-      "slug": "glycine-airman-vintage-the-chief-gmt-40",
-      "target": "€600–700",
-      "note": "Priority: #1 next purchase and main GMT target. Aim for an all-in price of roughly €600–€700; ≤€650 is especially attractive. €700–€800 may be acceptable from an EU seller with a full warranty. Wait at €995."
-    },
-    {
-      "rank": 2,
       "name": "Seiko Prospex Alpinist 'Classic Pine Green'",
       "slug": "seiko-prospex-alpinist-classic-pine-green",
       "target": "Under €900",
-      "note": "Priority: #2 — one of the next purchases. EU street price is roughly €885–€930 in late 2026 (idealo, Chrono24); official Seiko price is USD 900. Target under €900 all-in, and ≤€850 is a strong buy."
-    },
-    {
-      "rank": 3,
-      "name": "Hamilton Khaki Field Mechanical 38",
-      "slug": "hamilton-khaki-field-mechanical-38",
-      "target": "€350–400",
-      "note": "Priority: #3. Catawiki auction target: €350–€400 all-in. First manual-wind field watch. Compare fees and shipping before bidding."
-    },
-    {
-      "rank": 4,
-      "name": "Certina DS Action Diver 38",
-      "slug": "certina-ds-action-diver-38",
-      "target": "Under €1,000",
-      "note": "Priority: #4. Target under €1,000 all-in. First dedicated mechanical diver. Compare the exact variant and condition before purchase."
+      "note": "Priority: #1 — one of the next purchases. EU street price is roughly €885–€930 in late 2026 (idealo, Chrono24); official Seiko price is USD 900. Target under €900 all-in, and ≤€850 is a strong buy."
     }
   ],
-  "premium": [
-    {
-      "name": "IWC Pilot's Watch Mark XX",
-      "slug": "iwc-pilots-watch-mark-xx",
-      "target": "€4,000–4,500",
-      "note": "Premium pilot target. Pre-owned target €4,000–€4,500; ≤€4,000 is excellent. The earlier collection note recorded retail at approximately €5,900; verify current price and exact variant when shopping."
-    },
-    {
-      "name": "Longines Spirit Zulu Time Green",
-      "slug": "longines-spirit-zulu-time-green",
-      "target": null,
-      "note": "Premium GMT target. Watching Catawiki; buy only at a strong all-in price after checking fees, shipping, and condition. No fixed price target recorded."
-    }
-  ],
-  "lower": [
-    {
-      "name": "Tissot Gentleman Powermatic 80",
-      "slug": "tissot-gentleman-powermatic-80",
-      "target": "Under €1,000",
-      "note": "Low priority. Earlier target: under €1,000. Revisit only if the price is compelling and the watch adds enough beyond the Orient."
-    },
-    {
-      "name": "Lorier Hyperion",
-      "slug": "lorier-hyperion",
-      "target": null,
-      "note": "GMT alternative. No price target recorded."
-    },
-    {
-      "name": "Nodus Contrail GMT",
-      "slug": "nodus-contrail-gmt",
-      "target": null,
-      "note": "GMT alternative. No price target recorded."
-    },
-    {
-      "name": "Traska Venturer GMT",
-      "slug": "traska-venturer-gmt",
-      "target": "€800–900",
-      "note": "Former main GMT target, now a lower-priority alternative to Glycine Airman Vintage The Chief GMT 40 GL0304. Earlier budget: around €800–€900."
-    }
-  ],
+  "premium": [],
+  "lower": [],
   "grail": [
     {
       "name": "Audemars Piguet Code 11.59 Starwheel",
@@ -1528,10 +941,7 @@ export const watchPlan = {
     }
   ],
   "strategy": [
-    "Add a new style, movement, or complication with each purchase where possible.",
-    "The Glycine is the current first-GMT target; the Longines is the premium GMT goal.",
-    "The Hamilton fills the manual-wind field gap, the Certina the diver gap, the Baltic the dress gap, and the IWC the premium pilot goal.",
-    "The Seiko Alpinist sits alongside Hamilton in the near-term queue: it adds an outdoor/land watch with a compass bezel and the collection's first green dial."
+    "Add a new style, movement, or complication with each purchase where possible."
   ],
   "rules": [
     "Always include a photo when adding a watch note, preferably an official image of the exact reference, saved locally in the vault and embedded in the note.",
