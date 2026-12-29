@@ -717,8 +717,88 @@ export const obsidianWatches = [
     "dial": "#25363d"
   },
   {
-    "slug": "mido-commander-gradient",
+    "slug": "longines-conquest-chronograph",
     "number": 8,
+    "name": "Longines Conquest Chronograph",
+    "brand": "Longines",
+    "model": "Conquest Chronograph",
+    "status": "Wishlist",
+    "priority": "undecided",
+    "priorityRank": 8,
+    "priorityLabel": "Undecided",
+    "categories": [
+      "Chronograph",
+      "Sport"
+    ],
+    "reference": "L3.835.4.72.6",
+    "movement": "Automatic chronograph",
+    "caseSize": "42 mm",
+    "waterResistance": "10 bar / 100 m",
+    "crystal": "Sapphire with anti-reflective coating on both sides",
+    "bracelet": "Stainless steel with triple safety folding clasp",
+    "year": null,
+    "madeIn": null,
+    "targetPrice": null,
+    "idealPrice": null,
+    "purchasePrice": null,
+    "summary": "Automatic chronograph · 42 mm · 10 bar / 100 m",
+    "thoughts": null,
+    "personalNotes": null,
+    "purchaseNote": null,
+    "purchaseLead": null,
+    "notes": [],
+    "specText": null,
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Automatic chronograph"
+      },
+      {
+        "label": "Power reserve",
+        "value": "Up to 59 hours"
+      },
+      {
+        "label": "Frequency",
+        "value": "28,800 vibrations per hour"
+      },
+      {
+        "label": "Case",
+        "value": "42 mm stainless steel with ceramic bezel"
+      },
+      {
+        "label": "Dial",
+        "value": "Matte silver with black counters"
+      },
+      {
+        "label": "Crystal",
+        "value": "Sapphire with anti-reflective coating on both sides"
+      },
+      {
+        "label": "Water resistance",
+        "value": "10 bar / 100 m"
+      },
+      {
+        "label": "Bracelet",
+        "value": "Stainless steel with triple safety folding clasp"
+      }
+    ],
+    "image": {
+      "src": "/watches/longines-conquest-chronograph.webp",
+      "width": 1100,
+      "height": 1100,
+      "alt": "Longines Conquest Chronograph — Matte silver dial with black counters.",
+      "fit": "contain",
+      "background": null,
+      "caption": "Matte silver dial with black counters.",
+      "source": "https://www.longines.com/p/watch-conquest-chronograph-l3-835-4-72-6"
+    },
+    "detail": "Automatic chronograph · 42 mm",
+    "accent": "#aab4bb",
+    "dial": "#14191d"
+  },
+  {
+    "slug": "mido-commander-gradient",
+    "number": 9,
     "name": "Mido Commander Gradient",
     "brand": "Mido",
     "model": "Commander Gradient",
@@ -794,7 +874,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "audemars-piguet-code-11-59-starwheel",
-    "number": 9,
+    "number": 10,
     "name": "Audemars Piguet Code 11.59 Starwheel",
     "brand": "Audemars Piguet",
     "model": "Code 11.59 Starwheel",
@@ -841,7 +921,7 @@ export const obsidianWatches = [
   },
   {
     "slug": "iwc-portugieser-perpetual-calendar",
-    "number": 10,
+    "number": 11,
     "name": "IWC Portugieser Perpetual Calendar",
     "brand": "IWC",
     "model": "Portugieser Perpetual Calendar",

@@ -41,7 +41,7 @@ test("renders the dashboard as the home page", async () => {
   assert.match(html, /Pi-hole/);
   assert.match(html, /Every app, one list\./);
   assert.match(html, /Search apps (&amp;|&) notes/);
-  assert.match(html, /Wishlist<\/span><strong>02<\/strong>/);
+  assert.match(html, /Wishlist<\/span><strong>03<\/strong>/);
   assert.match(html, /Owned<\/span><strong>06<\/strong>/);
   assert.doesNotMatch(html, /Your site is taking shape|react-loading-skeleton/);
 });
@@ -68,6 +68,8 @@ test("keeps the watch and notes archive at /archive", async () => {
   assert.match(html, /Silver Snowflake/);
   assert.match(html, /SSX01B701/);
   assert.match(html, /Mido Commander Gradient/);
+  assert.match(html, /Longines Conquest Chronograph/);
+  assert.ok(html.includes("L3.835.4.72.6"));
   assert.doesNotMatch(html, /Glycine Airman|Hamilton Khaki|Certina DS Action|Baltic MR Classic|IWC Pilot|Longines Spirit|Tissot Gentleman|Traska Venturer|Nodus Contrail|Lorier Hyperion/);
   assert.match(html, /Next purchase/);
   assert.match(html, /\/watches\/seiko-prospex-alpinist-classic-pine-green\.webp/);
@@ -75,8 +77,8 @@ test("keeps the watch and notes archive at /archive", async () => {
   assert.match(html, /The order I/);
   assert.match(html, /Audemars Piguet Code 11\.59 Starwheel/);
   assert.match(html, /Ultimate goal/);
-  assert.equal((html.match(/class="watch-card"/g) ?? []).length, 10);
-  assert.equal((html.match(/class="watch-photo"/g) ?? []).length, 10);
+  assert.equal((html.match(/class="watch-card"/g) ?? []).length, 11);
+  assert.equal((html.match(/class="watch-photo"/g) ?? []).length, 11);
   assert.match(html, /href="\/"/);
 });
 
